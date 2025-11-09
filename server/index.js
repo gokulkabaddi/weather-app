@@ -15,7 +15,7 @@ app.use(express.static(path.join(__dirname, "../public")));
 // Weather API endpoint
 app.get("/weather", async (req, res) => {
   const city = req.query.q;
-  const apiKey = "YOUR_OPENWEATHERMAP_API_KEY"; // Replace with your OpenWeatherMap API key
+  const apiKey = "cad52a2c9695198c2fd49ea9ef577cd1"; // Replace with your OpenWeatherMap API key
   const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`;
 
   try {
